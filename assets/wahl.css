@@ -1,0 +1,23 @@
+/* Wahlseite TIDE: Schild und Liste (Vorlage Bareiss varianten.css) */
+.wsek{position:relative}
+.wv[hidden]{display:none!important}
+.wschild{position:fixed;right:12px;bottom:12px;z-index:80;width:230px;padding:14px 16px 13px;border-radius:16px;background:rgba(37,33,15,.95);color:#F7EEE0;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);border-top:2px solid #948055;font:400 14px/1.35 Jost,sans-serif;cursor:pointer;user-select:none}
+.wschild b{display:flex;justify-content:space-between;gap:8px;font:400 17px/1.2 Marcellus,serif}
+.wschild b em{font:500 13px/1.6 Jost,sans-serif;letter-spacing:.06em;color:#D9C7B0;font-style:normal;font-variant-numeric:tabular-nums}
+.wschild i{display:block;margin-top:3px;font-style:normal;color:#e9d9b8}
+.wschild small{display:block;margin-top:7px;font:500 13px/1.3 Jost,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#b9a989}
+.wliste{position:fixed;right:12px;bottom:140px;z-index:80;width:360px;max-height:min(70vh,640px);overflow:auto;padding:10px;border-radius:16px;background:#F7EEE0;color:#25210F;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);border:1px solid rgba(148,128,85,.4)}
+.wliste[hidden]{display:none}
+.wliste button{display:grid;grid-template-columns:1fr auto;gap:10px;width:100%;padding:9px 10px;border:0;border-radius:10px;background:none;text-align:left;cursor:pointer;font:400 14px/1.3 Jost,sans-serif}
+.wliste button:hover{background:#EDE1CF}
+.wliste button em{font-style:normal;color:#63512F;font-variant-numeric:tabular-nums}
+.wliste button span{display:block;color:#63512F;font-size:13px;margin-top:2px}
+.wliste p{padding:8px 10px 10px;font:400 13px/1.5 Jost,sans-serif;color:#63512F;border-bottom:1px solid #D9C7B0;margin-bottom:6px}
+:where(main>.wsek>.wv)>section{position:relative;z-index:1;background:var(--kalk)}
+main>.wsek>.wv>section.durchblick{z-index:0;background:none}
+main>.wsek>.wv>section+section:not(.durchblick){margin-top:calc(-1*var(--ecke));border-radius:var(--ecke) var(--ecke) 0 0}
+main>.wsek+.wsek>.wv>section:first-child:not(.durchblick){margin-top:calc(-1*var(--ecke));border-radius:var(--ecke) var(--ecke) 0 0}
+main>.wsek:first-child>.wv>section:first-child{margin-top:0;border-radius:0}
+main+.wsek>.wv>.fuss{position:relative;z-index:2;margin-top:calc(-1*var(--ecke));border-radius:var(--ecke) var(--ecke) 0 0;overflow:clip}
+@media (max-width:700px){.wschild{width:200px;right:10px;bottom:10px}.wliste{left:10px;right:10px;width:auto}}
+.wschild.wschild--links{right:auto;left:12px}@media (max-width:700px){.wschild.wschild--links{left:10px}}

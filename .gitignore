@@ -1,0 +1,4 @@
+_melder
+__pycache__/
+*.vor-*
+*.tmp*
