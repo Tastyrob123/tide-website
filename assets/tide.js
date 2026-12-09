@@ -205,3 +205,9 @@
     if (neu) neu.addEventListener('click', function () { af.querySelector('.af__danke').hidden = true; af.querySelector('.af__inhalt').hidden = false; });
   }
 })();
+
+/* Bilder vorladen (Robert 09.12.2026: «warum laden die bilder manchmal so nach?»): Safari holt Bilder mit loading=lazy erst kurz vor dem Rand, dann steht die leere Fläche da. Sobald das erste Bild fertig ist, lädt die Seite alle übrigen Bilder still im Hintergrund. */
+(function () {
+  function alle() { document.querySelectorAll('img[loading="lazy"]').forEach(function (i) { i.loading = 'eager'; }); }
+  if (document.readyState === 'complete') setTimeout(alle, 200); else addEventListener('load', function () { setTimeout(alle, 200); });
+})();

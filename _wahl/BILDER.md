@@ -1,0 +1,143 @@
+# Bilder für die Fassungen (Name → Quelle, Format, ob schon auf einer Seite)
+
+Alle liegen als `assets/img/<name>-<breite>.webp` vor. In bau.py: `bild(name, alt, cls, sizes)` oder `img(name, sizes, alt)`.
+Übersichten zum Ansehen: `../bilder-tide/uebersicht-hotel.jpg`, `uebersicht-restaurants.jpg`, `uebersicht-marisma-arve.jpg`.
+
+- `haus` · 101-aussen-haus-blaue-stunde · quer 2528×1696 · schon auf einer Seite
+- `bar-steg` · 102-aussen-bar-steg · quer 2528×1696 · schon auf einer Seite
+- `strandterrasse` · 103-aussen-strandterrasse · quer 2528×1696 · schon auf einer Seite
+- `eingang` · 104-aussen-eingang · quer 2528×1696 · schon auf einer Seite
+- `luftbild` · 106-aussen-luftbild · quer 2528×1696 · schon auf einer Seite
+- `strand-morgen` · 107-aussen-strand-morgen · quer 2528×1696 · schon auf einer Seite
+- `steghaeuser-nacht` · 108-aussen-steghaeuser-nacht · quer 2528×1696 · schon auf einer Seite
+- `treppe` · 109-lobby-treppe · quer 2528×1696 · schon auf einer Seite
+- `lounge` · 110-lounge-tag · quer 2528×1696 · schon auf einer Seite
+- `capiz` · 113-detail-capiz · hoch 1856×2304 · schon auf einer Seite
+- `empfang` · 114-empfang · quer 2528×1696 · schon auf einer Seite
+- `flur` · 115-flur-nischen · quer 2528×1696 · schon auf einer Seite
+- `elbzimmer` · 116-elbzimmer-abend · quer 2528×1696 · schon auf einer Seite
+- `strandzimmer` · 117-strandzimmer · quer 2528×1696 · schon auf einer Seite
+- `steghaus-glas` · 118-steghaus-glasboden · quer 2528×1696 · schon auf einer Seite
+- `steghaus-becken` · 119-steghaus-becken · quer 2528×1696 · schon auf einer Seite
+- `steghaus-schlafen` · 120-steghaus-schlafen · quer 2528×1696 · schon auf einer Seite
+- `lotsensuite` · 121-lotsensuite · quer 2528×1696 · schon auf einer Seite
+- `lotsen-dach` · 122-lotsensuite-dachterrasse · quer 2528×1696 · schon auf einer Seite
+- `kopfteil` · 123-detail-kopfteil · hoch 1856×2304 · schon auf einer Seite
+- `fensterbank` · 124-detail-fensterbank · hoch 1856×2304 · schon auf einer Seite
+- `suite-sauna` · 125-suite-sauna · quer 2528×1696 · schon auf einer Seite
+- `steinbad` · 126-steinbad · quer 2528×1696 · schon auf einer Seite
+- `waschtisch` · 127-felswaschtisch · hoch 1856×2304 · schon auf einer Seite
+- `aussenbad` · 128-aussenbad · quer 2528×1696 · schon auf einer Seite
+- `spa-becken` · 129-spa-becken · quer 2528×1696 · schon auf einer Seite
+- `sauna-steg` · 130-sauna-steg · quer 2528×1696 · schon auf einer Seite
+- `ruheraum` · 131-ruheraum · quer 2528×1696 · schon auf einer Seite
+- `steindusche` · 132-steindusche · hoch 1856×2304 · schon auf einer Seite
+- `seife` · 133-detail-seife · hoch 1856×2304 · schon auf einer Seite
+- `behandlung` · 134-behandlung · quer 2528×1696 · schon auf einer Seite
+- `lotsenhaeuser` · 135-umgebung-lotsenhaeuser · quer 2528×1696 · schon auf einer Seite
+- `museumshafen` · 136-umgebung-museumshafen · quer 2528×1696 · schon auf einer Seite
+- `faehre` · 137-anreise-faehre · quer 2528×1696 · schon auf einer Seite
+- `bar-innen` · 138-bar-innen · quer 2528×1696 · schon auf einer Seite
+- `calamansi` · 139-getraenk-calamansi · hoch 1856×2304 · schon auf einer Seite
+- `fruehstueck` · 140-fruehstueck-terrasse · quer 2528×1696 · schon auf einer Seite
+- `fitness` · 142-fitness · quer 2528×1696 · schon auf einer Seite
+- `zimmerservice` · 144-zimmerservice · quer 2528×1696 · schon auf einer Seite
+- `garten` · 145-garten · quer 2528×1696 · schon auf einer Seite
+- `willkommen` · 147-willkommen · hoch 1856×2304 · schon auf einer Seite
+- `yoga` · 148-yoga-steg · quer 2528×1696 · schon auf einer Seite
+- `gaeste-steg` · 150-gaeste-steg · quer 2528×1696 · schon auf einer Seite
+- `k-gastraum` · 201-kinilaw-gastraum-tag · quer 2528×1696 · schon auf einer Seite
+- `k-terrasse` · 206-kinilaw-terrasse-sand · quer 2528×1696 · schon auf einer Seite
+- `k-sud` · 209-kinilaw-sud-giessen · hoch 1856×2304 · schon auf einer Seite
+- `m-barra` · 214-marisma-barra · quer 2528×1696 · schon auf einer Seite
+- `m-jamon` · 216-marisma-jamon · hoch 1856×2304 · schon auf einer Seite
+- `m-gambas` · 217-marisma-gambas · hoch 1856×2304 · schon auf einer Seite
+- `m-pulpo` · 218-marisma-pulpo · hoch 1856×2304 · schon auf einer Seite
+- `m-croquetas` · 219-marisma-croquetas · hoch 1856×2304 · schon auf einer Seite
+- `m-sherry` · 222-marisma-sherry · quer 2528×1696 · schon auf einer Seite
+- `m-eingang` · 301-marisma-eingang · quer 2528×1696 · schon auf einer Seite
+- `a-tisch` · 228-arve-tisch · hoch 1856×2304 · schon auf einer Seite
+- `a-kaesewagen` · 229-arve-kaesewagen · quer 2528×1696 · schon auf einer Seite
+- `a-schokolade` · 233-arve-schokolade · hoch 1856×2304 · schon auf einer Seite
+- `a-wein` · 234-arve-wein · hoch 1856×2304 · schon auf einer Seite
+- `a-stube` · 238-arve-stube · quer 2528×1696 · schon auf einer Seite
+- `aussen-winternebel` · 105-aussen-winternebel · quer 2528×1696
+- `lounge-kamin` · 111-lounge-kamin · quer 2528×1696
+- `bibliothek` · 112-bibliothek · quer 2528×1696
+- `tagungsraum` · 141-tagungsraum · quer 2528×1696
+- `hund` · 143-hund · hoch 1856×2304
+- `tafel-strand` · 146-tafel-strand · quer 2528×1696
+- `fahrrad-eingang` · 149-fahrrad-eingang · quer 2528×1696
+- `k-gastraum-abend` · 202-kinilaw-gastraum-abend · quer 2528×1696
+- `k-tresen` · 203-kinilaw-tresen · quer 2528×1696
+- `k-fisch-schneiden` · 204-kinilaw-fisch-schneiden · hoch 1856×2304
+- `k-tisch-fenster` · 205-kinilaw-tisch-fenster · quer 2528×1696
+- `k-zutaten` · 207-kinilaw-zutaten · hoch 1856×2304
+- `k-gaeste-haende` · 208-kinilaw-gaeste-haende · quer 2528×1696
+- `k-nische` · 210-kinilaw-nische · quer 2528×1696
+- `k-eingang` · 211-kinilaw-eingang · quer 2528×1696
+- `k-kokosnuss` · 212-kinilaw-kokosnuss · hoch 1856×2304
+- `k-getraenke` · 213-kinilaw-getraenke · hoch 1856×2304
+- `m-gastraum` · 215-marisma-gastraum · quer 2528×1696
+- `m-pan-tomate` · 220-marisma-pan-tomate · hoch 1856×2304
+- `m-tortilla` · 221-marisma-tortilla · hoch 1856×2304
+- `m-tapas-tisch` · 223-marisma-tapas-tisch · quer 2528×1696
+- `m-plancha` · 224-marisma-plancha · quer 2528×1696
+- `m-crema-catalana` · 225-marisma-crema-catalana · hoch 1856×2304
+- `m-fenster-elbe` · 226-marisma-fenster-elbe · quer 2528×1696
+- `a-saal` · 227-arve-saal · quer 2528×1696
+- `a-tete-de-moine` · 230-arve-tete-de-moine · hoch 1856×2304
+- `a-hirsch` · 231-arve-hirsch · hoch 1856×2304
+- `a-fisch` · 232-arve-fisch · hoch 1856×2304
+- `a-pass` · 235-arve-pass · quer 2528×1696
+- `a-amuse` · 236-arve-amuse · hoch 1856×2304
+- `a-fondue` · 237-arve-fondue · quer 2528×1696
+- `a-brot-butter` · 239-arve-brot-butter · hoch 1856×2304
+- `a-fenster-nacht` · 240-arve-fenster-nacht · quer 2528×1696
+- `m-bar-gaeste` · 302-marisma-bar-gaeste · quer 2528×1696
+- `m-vermut` · 303-marisma-vermut · hoch 1856×2304
+- `m-cava` · 304-marisma-cava · hoch 1856×2304
+- `m-arroz-negro` · 305-marisma-arroz-negro · hoch 1856×2304
+- `m-rodaballo` · 306-marisma-rodaballo · quer 2528×1696
+- `m-carabineros` · 307-marisma-carabineros · hoch 1856×2304
+- `m-secreto` · 308-marisma-secreto · hoch 1856×2304
+- `m-boquerones` · 309-marisma-boquerones · hoch 1856×2304
+- `m-manchego` · 310-marisma-manchego · hoch 1856×2304
+- `m-padron` · 311-marisma-padron · hoch 1856×2304
+- `m-churros` · 312-marisma-churros · hoch 1856×2304
+- `m-bodega-tafel` · 313-marisma-bodega-tafel · quer 2528×1696
+- `m-terrasse` · 314-marisma-terrasse · quer 2528×1696
+- `m-weinwand` · 315-marisma-weinwand · quer 2528×1696
+- `a-eingang` · 316-arve-eingang · quer 2528×1696
+- `a-saal-tag` · 317-arve-saal-tag · quer 2528×1696
+- `a-service` · 318-arve-service · quer 2528×1696
+- `a-cloche` · 319-arve-cloche · hoch 1856×2304
+- `a-geschnetzeltes` · 320-arve-geschnetzeltes · hoch 1856×2304
+- `a-lamm` · 321-arve-lamm · hoch 1856×2304
+- `a-forelle` · 322-arve-forelle · hoch 1856×2304
+- `a-consomme` · 323-arve-consomme · hoch 1856×2304
+- `a-raclette` · 324-arve-raclette · quer 2528×1696
+- `a-pralinen` · 325-arve-pralinen · hoch 1856×2304
+- `a-weinkeller` · 326-arve-weinkeller · quer 2528×1696
+- `a-dekantieren` · 327-arve-dekantieren · hoch 1856×2304
+- `a-chefs-table` · 328-arve-chefs-table · quer 2528×1696
+- `a-meringue` · 329-arve-meringue · hoch 1856×2304
+- `a-lounge` · 330-arve-lounge · quer 2528×1696
+- `kd-k01` · KINILAW-Teller 17 · hoch 1792×2240 · schon auf einer Seite
+- `kd-k02` · KINILAW-Teller 18 · hoch 1792×2240 · schon auf einer Seite
+- `kd-k03` · KINILAW-Teller 19 · hoch 1792×2240 · schon auf einer Seite
+- `kd-k04` · KINILAW-Teller 20 · hoch 1792×2240 · schon auf einer Seite
+- `kd-k05` · KINILAW-Teller 21 · hoch 1792×2240 · schon auf einer Seite
+- `kd-k06` · KINILAW-Teller 22 · hoch 1792×2240 · schon auf einer Seite
+- `kd-25` · KINILAW-Teller 25 · hoch 1792×2240
+- `kd-27` · KINILAW-Teller 27 · hoch 1792×2240
+- `kd-28` · KINILAW-Teller 28 · hoch 1792×2240
+- `kd-70` · KINILAW-Teller 70 · hoch 1792×2240
+- `kd-71` · KINILAW-Teller 71 · hoch 1792×2240
+- `kd-73` · KINILAW-Teller 73 · hoch 1792×2240
+- `kd-74` · KINILAW-Teller 74 · hoch 1792×2240
+- `kd-76` · KINILAW-Teller 76 · hoch 1792×2240
+- `kd-78` · KINILAW-Teller 78 · hoch 1792×2240
+- `kd-79` · KINILAW-Teller 79 · hoch 1792×2240
+- `kd-80` · KINILAW-Teller 80 · hoch 1792×2240
+- `kd-81` · KINILAW-Teller 81 · hoch 1792×2240
